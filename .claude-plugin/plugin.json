@@ -1,0 +1,13 @@
+{
+  "name": "draftroom",
+  "version": "1.0.0",
+  "description": "Check assignments, review creative work and follow deadlines in Draftroom.",
+  "author": { "name": "Draftroom Technologies Private Limited", "url": "https://draftroom.works" },
+  "homepage": "https://draftroom.works",
+  "privacyPolicyUrl": "https://draftroom.works/privacy",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": ["creative", "reviews", "tasks"],
+  "mcpServers": {
+    "draftroom": { "type": "http", "url": "https://app.draftroom.works/api/mcp" }
+  }
+}

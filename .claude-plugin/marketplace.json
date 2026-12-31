@@ -1,0 +1,6 @@
+{
+  "name": "draftroom-tools",
+  "metadata": { "description": "Connect Claude Code to Draftroom for creative project reviews." },
+  "owner": { "name": "Draftroom Technologies Private Limited" },
+  "plugins": [{ "name": "draftroom", "source": "./" }]
+}
